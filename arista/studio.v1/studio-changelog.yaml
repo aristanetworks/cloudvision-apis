@@ -7,6 +7,10 @@
 # New entries go on top.
 
 Changes:
+    - date: 2026-11-03
+      description: Document optional "inputs" after resolver tag-query paths
+      version: 1.8.7
+
     - date: 2026-10-29
       description: Add Transformation Option to string input field properties
       version: 1.8.6
